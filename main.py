@@ -7,7 +7,7 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
-@app.get("/")
+@app.get("https://api.telegram.org/bot8575174566:AAGTJrbhTuzbb88okSHz9NO0yowcn9L2PKA/setWebhook?url=https://letterboxd-randomizer-turbo2000.vercel.app")
 def read_root():
     return {"status": "ok"}
 
